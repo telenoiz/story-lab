@@ -10,8 +10,8 @@
 
 | Приложение | Скачать | Установка в проект |
 | --- | --- | --- |
-| Codex | [Skill ZIP](https://github.com/telenoiz/story-lab/raw/main/StoryLab-Skill-0.8.0.zip) | Скопируйте папку `storylab` из архива в `.agents/skills/`, заново откройте проект и вызовите `$storylab`. [Инструкция](skill/README.md) |
-| OpenCode | [Agent + Skill ZIP](https://github.com/telenoiz/story-lab/raw/main/StoryLab-OpenCode-0.8.0.zip) | Перенесите содержимое скрытой папки `.opencode` в одноимённую папку проекта, сохранив свои настройки. Выберите агента `storylab`. [Инструкция](opencode/README.md) |
+| Codex | [Skill ZIP](https://raw.githubusercontent.com/telenoiz/story-lab/aa0b362523afde4dfc8767a0e91b476582382a91/StoryLab-Skill-0.8.0.zip) | Скопируйте папку `storylab` из архива в `.agents/skills/`, заново откройте проект и вызовите `$storylab`. [Инструкция](skill/README.md) |
+| OpenCode | [Agent + Skill ZIP](https://raw.githubusercontent.com/telenoiz/story-lab/aa0b362523afde4dfc8767a0e91b476582382a91/StoryLab-OpenCode-0.8.0.zip) | Перенесите содержимое скрытой папки `.opencode` в одноимённую папку проекта, сохранив свои настройки. Выберите агента `storylab`. [Инструкция](opencode/README.md) |
 
 ## С чего начать разговор
 
