@@ -1,0 +1,4 @@
+interface:
+  display_name: "StoryLab"
+  short_description: "От смысла и аргументов до речи и репетиции защиты"
+  default_prompt: "Используй $storylab, чтобы собрать из моих материалов историю и проверить её слабые места."
